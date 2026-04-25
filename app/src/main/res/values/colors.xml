@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- GitHub Dark Theme Colors -->
+    <color name="background_primary">#0D1117</color>
+    <color name="background_secondary">#161B22</color>
+    <color name="background_tertiary">#21262D</color>
+    <color name="border">#30363D</color>
+    <color name="text_primary">#E6EDF3</color>
+    <color name="text_secondary">#8B949E</color>
+    <color name="accent_blue">#1F6FEB</color>
+    <color name="accent_green">#3FB950</color>
+    <color name="accent_red">#F85149</color>
+    <color name="accent_yellow">#E3B341</color>
+    <color name="accent_purple">#BC8CFF</color>
+    <color name="accent_orange">#D29922</color>
+    <color name="success">#3FB950</color>
+    <color name="error">#F85149</color>
+    <color name="warning">#D29922</color>
+
+    <!-- Splash Screen -->
+    <color name="splash_background">#0D1117</color>
+
+    <!-- Launcher Icon -->
+    <color name="launcher_background">#0D1117</color>
+    <color name="launcher_foreground">#E6EDF3</color>
+</resources>
